@@ -1,8 +1,6 @@
 package candidatos;
 
 /**
- * Candidato de almacén: además de los datos comunes tiene
- * si tiene carnet de conducir y carnet de carretilla.
  *
  * @author leo-calvo
  */
